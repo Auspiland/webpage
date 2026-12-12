@@ -147,4 +147,4 @@ run_simulation 실행
 - 히스토그램 SVG 생성(make_hist_svg) 및 summarize 기능 제공
 <!-- AUTO-UPDATE:END -->
 
-<!-- LAST_PROCESSED_SHA: dbfbe44a14af7614798e2906d1f1c7efd8a78d5f -->
+<!-- LAST_PROCESSED_SHA: 1f280476e3b264af0494f4ee07ee485762e8ee3d -->
